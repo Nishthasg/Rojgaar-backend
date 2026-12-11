@@ -35,8 +35,14 @@ const workerSchema = new mongoose.Schema({
     default: true 
   },
   profileImage: {
-    type: String,
-    default: ""
+     url: {
+      type: String,
+      default: ''
+     },
+     publicId: {
+      type: String,
+      default: ''
+     }
   },
   bio:{
     type: String,
